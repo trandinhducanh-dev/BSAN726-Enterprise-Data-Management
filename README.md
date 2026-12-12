@@ -4,7 +4,7 @@
 
 How can three sales managers report $5,400 more than their company earned? I traced the difference to three purchases that each involved two employees. This repository collects my work on sales reporting, data warehouses, trade networks and company rankings.
 
-[Read my four reflection articles](REPLACE_WITH_REFLECTION_LINK)
+[Read my four reflection articles](Tran_Anh_Articles.docx)
 
 ## Try the sales example
 
